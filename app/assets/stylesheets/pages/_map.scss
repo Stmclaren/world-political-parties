@@ -17,6 +17,21 @@
   overflow-y: auto;
 }
 
+.sidebar .empty-sidebar  {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin: auto;
+  padding-top: 120px;
+  opacity: 0.18;
+  width: 200px;
+}
+
+.sidebar .empty-sidebar img {
+  opacity: 0.18;
+  width: 200px;
+}
+
 @media (min-width: 992px) {
   .map-container {
     flex-direction: row;

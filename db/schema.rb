@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_10_09_151947) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_04_151915) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -43,10 +43,16 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_09_151947) do
     t.text "government_structure"
     t.string "iso"
     t.text "key_issues"
+    t.string "latest_article_outlet"
+    t.datetime "latest_article_published_at"
+    t.text "latest_article_summary"
+    t.string "latest_article_title"
+    t.string "latest_article_url"
     t.string "name"
     t.text "news_keywords"
     t.text "political_parties"
     t.string "ruling_party"
+    t.jsonb "search_keywords"
     t.string "slug"
     t.boolean "track_news", default: false, null: false
     t.datetime "updated_at", null: false

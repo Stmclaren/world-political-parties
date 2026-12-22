@@ -24,4 +24,7 @@ Rails.application.routes.draw do
     resource :dashboard, only: :show
     resources :countries, only: [ :index, :show, :edit, :update ]
   end
+  namespace :api do
+    resources :countries, only: [ :index, :update ]
+  end
 end
